@@ -16,3 +16,9 @@ a7c3c95166c83d1dea9d067e2cadf1fdf7cc4369b8b5f895196ae9c62394b7e4  frozen-b17/rtl
 197b805d23d834724d05fde53a02679e79c5635fc63e7b20d31e87be57815150  frozen-b17/rtl/g2_record_fetch.sv
 5d9b29037c153e718d553506e7579ceac16d752f86402f229dcf5d8472181e10  frozen-b17/rtl/g303_nibble_host.sv
 d205a9e07bcdcb10cbcb5b8ca8a1858bf57e0c98105be934d1c06a2e6b26a751  frozen-b17/rtl/tt_um_g3_c128_256.v
+1856d1123c643effd2c6b2de48ac2236a9a38a22d1fe2a81e8111307d2291b99  evidence/loader-stop-safety-2026-11-26/report.md
+af5e171de4ca25450d62edb0cc94415f7e777e146a4ac7f7ef074fad21c7fded  evidence/loader-stop-safety-2026-11-26/tracking-receipt.json
+938aea656d53a7fa70d9a3fb41a1767c6ddc2625901ac40b8beb624a734ba5d0  evidence/loader-stop-safety-2026-11-26/run-summary.json
+cbe488e5a866ebb2727bd100eaad10f54579cd00cfb4cb025720faf5c8bbbd6d  evidence/loader-stop-safety-2026-11-26/tb_loader_stop.sv
+a86b709c74422c3c041453b736fc5d8f12a6f9ed6f2f6030c5ed8d78ad5041a5  evidence/loader-stop-safety-2026-11-26/image.bin
+ed826a0f419e52d322748f5999582a4c0db2504bffd8d99da350545dcec3dfb9  evidence/loader-stop-safety-2026-11-26/image.meta.json

@@ -1,0 +1,223 @@
+{
+  "schema": "g504-loader-stop-safety-tracking-receipt/1",
+  "date": "2026-11-26T09:49:11Z",
+  "worker": "single-owner directed run (one session, no concurrent native runs)",
+  "baseline": {
+    "name": "baseline-hw-v0.1",
+    "commit": null,
+    "immutable": true,
+    "label": "frozen B17 baseline (baseline-hw-v0.1)"
+  },
+  "freeze_manifest": {
+    "path": "evidence/G4/g407-freeze-20261118/freeze-manifest.json",
+    "sha256": "ca9f768f07dd85534beb9587417f84092f8996d705b84d77f17b331c2bb89f82",
+    "source_set": "sets.rtl_and_reviewed_semantics.files"
+  },
+  "b17_source_sha256": {
+    "g2_ac_pins.sv": "00c2aee19a1d8e23af1893825e36dc217cda977d7ff1d99c5d750587029d19f4",
+    "g2_ac_scalar_decode.sv": "a7c3c95166c83d1dea9d067e2cadf1fdf7cc4369b8b5f895196ae9c62394b7e4",
+    "g2_ac_serial_payload.sv": "647f631c7a39e278e787f81fd95ab49093946767b72924be250293c6135acf84",
+    "g2_c128.sv": "1ff81bd578b7334f0573c4c83f8de8d17367d7932b4acc80924ac247ee89a253",
+    "g2_record_fetch.sv": "197b805d23d834724d05fde53a02679e79c5635fc63e7b20d31e87be57815150",
+    "g303_nibble_host.sv": "5d9b29037c153e718d553506e7579ceac16d752f86402f229dcf5d8472181e10",
+    "tt_um_g3_c128_256.v": "d205a9e07bcdcb10cbcb5b8ca8a1858bf57e0c98105be934d1c06a2e6b26a751"
+  },
+  "b17_sources_reverified_after_run": true,
+  "bench": {
+    "path": "tb_loader_stop.sv",
+    "sha256": "cbe488e5a866ebb2727bd100eaad10f54579cd00cfb4cb025720faf5c8bbbd6d",
+    "elaboration": "iverilog -g2012 -s tb_loader_stop + 7 B17 sources (Icarus 12.0)"
+  },
+  "runner": {
+    "path": "run.py",
+    "mode": "stop-at-first-failure",
+    "lock": "evidence/G5/native.lock (LOCK_EX|LOCK_NB, acquired before staging/native work)",
+    "lock_waits": 0,
+    "caps": {
+      "wall_s_max": 20,
+      "rlimit_as_bytes": 536870912,
+      "retries": 0
+    }
+  },
+  "attempt_dir": "attempt-20261126T082434Z",
+  "overall": {
+    "cases_total": 12,
+    "cases_passed": 12,
+    "cases_failed": 0,
+    "first_failure": null,
+    "verdict": "PASS 12/12"
+  },
+  "per_case": [
+    {
+      "case": 0,
+      "fixture": "A-clean",
+      "key": "case00-A-clean",
+      "vvp_exit": 0,
+      "wall_s": 2.319,
+      "run_log_sha256": "8272664f852bee20c05c166572bdfa84154c7b038fcfbb2cdec28553d4252998",
+      "run_log_path": "attempt-20261126T082434Z/runs/A-clean/run.log",
+      "verdict": "PASS"
+    },
+    {
+      "case": 1,
+      "fixture": "B-incomplete",
+      "key": "case01-B-incomplete",
+      "vvp_exit": 0,
+      "wall_s": 0.115,
+      "run_log_sha256": "aa9549715a21a7e23019b646b1e87990e72736744d9f59bc47490b73980fc919",
+      "run_log_path": "attempt-20261126T082434Z/runs/B-incomplete/run.log",
+      "verdict": "PASS"
+    },
+    {
+      "case": 2,
+      "fixture": "C-badcrc",
+      "key": "case02-C-badcrc",
+      "vvp_exit": 0,
+      "wall_s": 0.116,
+      "run_log_sha256": "2e0434eb266605c3b0a0833ea98e061f241e38bcd36aacbd3f697cead3b16969",
+      "run_log_path": "attempt-20261126T082434Z/runs/C-badcrc/run.log",
+      "verdict": "PASS"
+    },
+    {
+      "case": 3,
+      "fixture": "D1-reset-midrun",
+      "key": "case03-D1-reset-midrun",
+      "vvp_exit": 0,
+      "wall_s": 0.115,
+      "run_log_sha256": "2ece6f30c077afe7b0aa0adfddf583e9f4d775343e4fb0a40f8df264ebb2e970",
+      "run_log_path": "attempt-20261126T082434Z/runs/D1-reset-midrun/run.log",
+      "verdict": "PASS"
+    },
+    {
+      "case": 4,
+      "fixture": "D2-deselect-midrun",
+      "key": "case04-D2-deselect-midrun",
+      "vvp_exit": 0,
+      "wall_s": 0.115,
+      "run_log_sha256": "43450139e77439fde15f336b901db33bb16d1d204cac1da4a9d07a3e7dd212f3",
+      "run_log_path": "attempt-20261126T082434Z/runs/D2-deselect-midrun/run.log",
+      "verdict": "PASS"
+    },
+    {
+      "case": 5,
+      "fixture": "D3-reset-after-done",
+      "key": "case05-D3-reset-after-done",
+      "vvp_exit": 0,
+      "wall_s": 2.219,
+      "run_log_sha256": "d21650850837efa741f0c5d46927665f2c7da0baebb13fd88279d106430ec329",
+      "run_log_path": "attempt-20261126T082434Z/runs/D3-reset-after-done/run.log",
+      "verdict": "PASS"
+    },
+    {
+      "case": 6,
+      "fixture": "D4-deselect-after-done",
+      "key": "case06-D4-deselect-after-done",
+      "vvp_exit": 0,
+      "wall_s": 2.169,
+      "run_log_sha256": "daf0f096f24b9268d8ddaa407bee4a71d140e67aaf100df6fcbec98ac7899e5d",
+      "run_log_path": "attempt-20261126T082434Z/runs/D4-deselect-after-done/run.log",
+      "verdict": "PASS"
+    },
+    {
+      "case": 7,
+      "fixture": "D5-stop-midrun",
+      "key": "case07-D5-stop-midrun",
+      "vvp_exit": 0,
+      "wall_s": 0.115,
+      "run_log_sha256": "93e2bf9a807727b353ea930e72239e18fa038a7a55d497cddf9519913302388f",
+      "run_log_path": "attempt-20261126T082434Z/runs/D5-stop-midrun/run.log",
+      "verdict": "PASS"
+    },
+    {
+      "case": 8,
+      "fixture": "E1-start-empty",
+      "key": "case08-E1-start-empty",
+      "vvp_exit": 0,
+      "wall_s": 0.033,
+      "run_log_sha256": "bff10c9bc6b5ecdddb43edaa0844c1b8d71b40bd80d51539c82e8b1a4593b7a7",
+      "run_log_path": "attempt-20261126T082434Z/runs/E1-start-empty/run.log",
+      "verdict": "PASS"
+    },
+    {
+      "case": 9,
+      "fixture": "E2-arm-empty",
+      "key": "case09-E2-arm-empty",
+      "vvp_exit": 0,
+      "wall_s": 0.033,
+      "run_log_sha256": "2420eeb61f338f5ab6122330b314e0d241c17c0a71f91ff7a5a58a735680ae1e",
+      "run_log_path": "attempt-20261126T082434Z/runs/E2-arm-empty/run.log",
+      "verdict": "PASS"
+    },
+    {
+      "case": 10,
+      "fixture": "E3-start-after-fault",
+      "key": "case10-E3-start-after-fault",
+      "vvp_exit": 0,
+      "wall_s": 0.065,
+      "run_log_sha256": "3cd2d3a558500455a1391c6aada18221ec3fb6ba6d0bdbde53743ea8fe02dd06",
+      "run_log_path": "attempt-20261126T082434Z/runs/E3-start-after-fault/run.log",
+      "verdict": "PASS"
+    },
+    {
+      "case": 11,
+      "fixture": "E4-start-after-recover",
+      "key": "case11-E4-start-after-recover",
+      "vvp_exit": 0,
+      "wall_s": 0.115,
+      "run_log_sha256": "79d57adf561ded0660236a0dd74e1006a059d1c550f34bb5f88c7420f66212b1",
+      "run_log_path": "attempt-20261126T082434Z/runs/E4-start-after-recover/run.log",
+      "verdict": "PASS"
+    }
+  ],
+  "compile": {
+    "iverilog_exit": 0,
+    "wall_s": 0.033,
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "log_path": "attempt-20261126T082434Z/compile.log"
+  },
+  "oe_release_observation": {
+    "known_d07_discrepancy": "B17 holds protocol OE until the 2nd sampled edge of reset/deselect/STOP",
+    "fixed_here": false,
+    "owner_of_fix": "D07-v2 worker",
+    "samples": [
+      {
+        "sub_case": "D1-reset-midrun",
+        "control": "rst_n=0",
+        "edges_to_release": 2,
+        "t_assert_ns": 61900,
+        "t_release_ns": 61976,
+        "delta_ns": 76
+      },
+      {
+        "sub_case": "D2-deselect-midrun",
+        "control": "ena=0",
+        "edges_to_release": 2,
+        "t_assert_ns": 61900,
+        "t_release_ns": 61976,
+        "delta_ns": 76
+      },
+      {
+        "sub_case": "D5-stop-midrun",
+        "control": "ui_in[6]=1",
+        "edges_to_release": 2,
+        "t_assert_ns": 61900,
+        "t_release_ns": 61976,
+        "delta_ns": 76
+      }
+    ],
+    "cross_reference": "evidence/G5/g503-cdc-2026-11-21/d07-reset-stop-2026-11-21/independent-review.md"
+  },
+  "no_exec_monitor": {
+    "type": "cycle-level (every posedge) core_start / core running latch over each rejection window",
+    "positive_witness": "case 0 (A-clean) \u2014 monitor fires on the legitimate run",
+    "windows_covered": [
+      "B-incomplete (ARM/START after trap)",
+      "C-badcrc (ARM/START after trap)",
+      "D1/D2 (START after release)",
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  }
+}

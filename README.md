@@ -20,6 +20,8 @@ This repository is a progress snapshot for the Jane Street protocol-emulator ASI
 - [G5.04 exclusion classification](evidence/exclusion-classification-2026-11-25.md): coverage-gap review that reclassifies the D05 exclusions (SPI CS boundary, PHASE durations, streaming, analog, watchdog, bounds) into tested / limited-deferred / provably-unreachable, with contract and evidence justification. This copy is public-sanitized (the competition Notion link is omitted).
 
 - [G5.04 checker-scope status](evidence/checker-scope-status-2026-11-25.md): disposition summary mapping the four G5.04 gaps to closed-in-checker-scope (Data; coverage misclassification) versus carried to a new-simulation scope (raw boundary-timing/branch-path; loader/stop-safety). Public-sanitized copy.
+- [G5.04 loader/STOP safety — directed HDL run](evidence/loader-stop-safety-2026-11-26/report.md): 12/12 directed cases passed on the frozen B17 baseline — loader DONE→EMPTY with monitor witness, incomplete load → FAULT sticky, bad image CRC → FAULT sticky, reset-deselect and illegal-start fixtures → safe EMPTY / BADSTATE, and OE-release timing in the reset/deselect/STOP cases (recorded as directed observations with timestamps; the known two-sampled-edge release is tracked separately in the candidate-design record). Bundled: sanitized report, tracking receipt, per-case run summary, fixed testbench, and the 256-byte image with CRC16. Per-case logs and the retained first-failure attempt live in the local evidence tree, not in this snapshot.
+
 - [File checksums](SHA256SUMS): run `sha256sum -c SHA256SUMS` to verify the seven RTL files, three data files, and the G5.04 evidence. No new simulation, synthesis, or hardware tests were run for this export.
 
 [Apache License 2.0](LICENSE)

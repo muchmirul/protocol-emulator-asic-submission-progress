@@ -1,0 +1,10 @@
+{
+  "image_sha256": "a86b709c74422c3c041453b736fc5d8f12a6f9ed6f2f6030c5ed8d78ad5041a5",
+  "image_crc16": "0x03d6",
+  "size_bytes": 256,
+  "capacity_bytes": 256,
+  "row_count": 16,
+  "format": "C128-v0",
+  "source": "evidence/G5/g501-adversarial-seeded-2026-11-19/out/h1-uart-midrun/scenario.json (retained UART-TX16 image, frames 3..18)",
+  "note": "drives pin0 (UART TX) with initial OE=1 value=1; 16 TX entries, RX cap 16"
+}

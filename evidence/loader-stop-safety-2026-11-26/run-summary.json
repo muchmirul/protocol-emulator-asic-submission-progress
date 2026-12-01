@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-26T08:24:34Z",
+  "attempt_dir": "attempt-20261126T082434Z",
+  "mode": "stop-at-first-failure",
+  "first_failure": null,
+  "lock_waits": 0,
+  "bench_sha256": "cbe488e5a866ebb2727bd100eaad10f54579cd00cfb4cb025720faf5c8bbbd6d",
+  "freeze_manifest_sha256": "ca9f768f07dd85534beb9587417f84092f8996d705b84d77f17b331c2bb89f82",
+  "image": {
+    "sha256": "a86b709c74422c3c041453b736fc5d8f12a6f9ed6f2f6030c5ed8d78ad5041a5",
+    "crc16": "0x03d6",
+    "size_bytes": 256
+  },
+  "compile": {
+    "exit": 0,
+    "wall_s": 0.033
+  },
+  "cases": {
+    "case00-A-clean": {
+      "fixture": "A-clean",
+      "exit": 0,
+      "log_sha256": "8272664f852bee20c05c166572bdfa84154c7b038fcfbb2cdec28553d4252998",
+      "wall_s": 2.319
+    },
+    "case01-B-incomplete": {
+      "fixture": "B-incomplete",
+      "exit": 0,
+      "log_sha256": "aa9549715a21a7e23019b646b1e87990e72736744d9f59bc47490b73980fc919",
+      "wall_s": 0.115
+    },
+    "case02-C-badcrc": {
+      "fixture": "C-badcrc",
+      "exit": 0,
+      "log_sha256": "2e0434eb266605c3b0a0833ea98e061f241e38bcd36aacbd3f697cead3b16969",
+      "wall_s": 0.116
+    },
+    "case03-D1-reset-midrun": {
+      "fixture": "D1-reset-midrun",
+      "exit": 0,
+      "log_sha256": "2ece6f30c077afe7b0aa0adfddf583e9f4d775343e4fb0a40f8df264ebb2e970",
+      "wall_s": 0.115
+    },
+    "case04-D2-deselect-midrun": {
+      "fixture": "D2-deselect-midrun",
+      "exit": 0,
+      "log_sha256": "43450139e77439fde15f336b901db33bb16d1d204cac1da4a9d07a3e7dd212f3",
+      "wall_s": 0.115
+    },
+    "case05-D3-reset-after-done": {
+      "fixture": "D3-reset-after-done",
+      "exit": 0,
+      "log_sha256": "d21650850837efa741f0c5d46927665f2c7da0baebb13fd88279d106430ec329",
+      "wall_s": 2.219
+    },
+    "case06-D4-deselect-after-done": {
+      "fixture": "D4-deselect-after-done",
+      "exit": 0,
+      "log_sha256": "daf0f096f24b9268d8ddaa407bee4a71d140e67aaf100df6fcbec98ac7899e5d",
+      "wall_s": 2.169
+    },
+    "case07-D5-stop-midrun": {
+      "fixture": "D5-stop-midrun",
+      "exit": 0,
+      "log_sha256": "93e2bf9a807727b353ea930e72239e18fa038a7a55d497cddf9519913302388f",
+      "wall_s": 0.115
+    },
+    "case08-E1-start-empty": {
+      "fixture": "E1-start-empty",
+      "exit": 0,
+      "log_sha256": "bff10c9bc6b5ecdddb43edaa0844c1b8d71b40bd80d51539c82e8b1a4593b7a7",
+      "wall_s": 0.033
+    },
+    "case09-E2-arm-empty": {
+      "fixture": "E2-arm-empty",
+      "exit": 0,
+      "log_sha256": "2420eeb61f338f5ab6122330b314e0d241c17c0a71f91ff7a5a58a735680ae1e",
+      "wall_s": 0.033
+    },
+    "case10-E3-start-after-fault": {
+      "fixture": "E3-start-after-fault",
+      "exit": 0,
+      "log_sha256": "3cd2d3a558500455a1391c6aada18221ec3fb6ba6d0bdbde53743ea8fe02dd06",
+      "wall_s": 0.065
+    },
+    "case11-E4-start-after-recover": {
+      "fixture": "E4-start-after-recover",
+      "exit": 0,
+      "log_sha256": "79d57adf561ded0660236a0dd74e1006a059d1c550f34bb5f88c7420f66212b1",
+      "wall_s": 0.115
+    }
+  }
+}
